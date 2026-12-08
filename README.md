@@ -27,4 +27,13 @@
 
 ### Output:
 
+<img width="1730" height="872" alt="image" src="https://github.com/user-attachments/assets/f69f96ee-5e1a-476f-bb25-79e7265f959c" />
+<img width="1712" height="974" alt="image" src="https://github.com/user-attachments/assets/0a2b72ab-f6fb-45d2-845c-e6ccd759a242" />
+<img width="1724" height="926" alt="image" src="https://github.com/user-attachments/assets/0fc48d26-a1f5-4368-8ca3-cc553b430ee5" />
+<img width="1750" height="922" alt="image" src="https://github.com/user-attachments/assets/cc67d8c0-9b0a-4b39-8d54-2d31dd7be8eb" />
+
+
 ### Result:
+The Sentiment Analysis project was successfully implemented using RapidMiner with the Naive Bayes algorithm.
+
+The model achieved an accuracy of 49.17%, and the results were evaluated using a confusion matrix.
